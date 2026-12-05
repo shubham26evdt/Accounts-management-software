@@ -1,0 +1,8 @@
+# Synced ledger data
+*.db
+
+# Contains the secret sync token - never commit
+sync_button.tdl
+.env
+
+__pycache__/
